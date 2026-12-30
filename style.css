@@ -92,6 +92,7 @@ main {
 }
 
 .reset-btn {
+    padding: 13px 18.2px;
     color: #64748B;
     border: 1px solid #7f858d;
     background-color: #FFF;
