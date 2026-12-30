@@ -95,6 +95,10 @@ main {
     color: #64748B;
     border: 1px solid #7f858d;
     background-color: #FFF;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
 }
 
 .plus-btn {
