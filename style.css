@@ -80,6 +80,8 @@ main {
     font-weight: 600;
     cursor: pointer;
     border: none;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
 }
 
 .minus-btn {
@@ -139,11 +141,11 @@ hr {
 
 
 @media (max-width: 500px) {
-    .btn-card{
+    .btn-card {
         flex-direction: column;
     }
 
-    .name{
+    .name {
         flex-direction: column;
         line-height: 45px;
     }
